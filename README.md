@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/RehanShaik09/RehanShaik09/main/assets/profile-banner.svg" alt="Rehan Shaik — Building at the edge of AI and software" width="100%"/>
+<img src="https://raw.githubusercontent.com/RehanShaik09/RehanShaik09/main/assets/profile-banner.svg?v=20261226" alt="Rehan Shaik — Building at the edge of AI and software" width="100%"/>
 
 <br/>
 
@@ -35,10 +35,10 @@ These projects reflect different parts of my journey: building AI-assisted workf
 <div align="center">
 
 <a href="https://github.com/RehanShaik09/findr-ai">
-  <a href="https://github.com/RehanShaik09/findr-ai"><img src="https://raw.githubusercontent.com/RehanShaik09/RehanShaik09/main/assets/findr-card.svg" alt="FINDR AI repository card"/></a>
+  <a href="https://github.com/RehanShaik09/findr-ai"><img src="https://raw.githubusercontent.com/RehanShaik09/RehanShaik09/main/assets/findr-card.svg?v=20261226" alt="FINDR AI repository card"/></a>
 </a>
 <a href="https://github.com/RehanShaik09/quantum-gadgets-website">
-  <a href="https://github.com/RehanShaik09/quantum-gadgets-website"><img src="https://raw.githubusercontent.com/RehanShaik09/RehanShaik09/main/assets/quantum-card.svg" alt="Quantum Gadgets repository card"/></a>
+  <a href="https://github.com/RehanShaik09/quantum-gadgets-website"><img src="https://raw.githubusercontent.com/RehanShaik09/RehanShaik09/main/assets/quantum-card.svg?v=20261226" alt="Quantum Gadgets repository card"/></a>
 </a>
 
 </div>
@@ -163,7 +163,7 @@ This one stays last in the showcase—not because it matters least, but because 
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/RehanShaik09/RehanShaik09/main/assets/profile-footer.svg" width="100%" alt="Animated profile footer"/>
+<img src="https://raw.githubusercontent.com/RehanShaik09/RehanShaik09/main/assets/profile-footer.svg?v=20261226" width="100%" alt="Animated profile footer"/>
 
 <sub>Made with curiosity, caffeine, and an unreasonable number of iterations. ✨</sub>
 
