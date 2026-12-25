@@ -30,6 +30,8 @@ I learn by making things: taking an idea, figuring out the architecture, getting
 
 ## featured_work — Things I've built
 
+These projects reflect different parts of my journey: building AI-assisted workflows, designing digital storefronts, and learning how to turn an idea into a working experience. The first two are my current public highlights; the others show earlier steps along the way.
+
 <div align="center">
 
 <a href="https://github.com/RehanShaik09/findr-ai">
@@ -42,32 +44,75 @@ I learn by making things: taking an idea, figuring out the architecture, getting
 </div>
 
 ### 01 / [FINDR AI](https://github.com/RehanShaik09/findr-ai)
-**AI-assisted Lost & Found recovery platform**
+**An AI-assisted Lost & Found recovery platform**
 
-A privacy-first platform designed to connect lost-item reports with found-item submissions. It brings together image understanding, location-aware filtering, AI-assisted matching, private communication, and human-led ownership verification.
+Lost belongings are often reported through disconnected notice boards, social posts, or physical help desks. FINDR AI explores a more organised way to reconnect the person who lost an item with the person who found it—without exposing private information during the discovery process.
 
-<sub>React · TypeScript · Node.js · Express · Firebase · Gemini · Cloudinary</sub>
+The platform combines image understanding with location, category, description, and time-based filtering to identify promising lost-and-found pairs. A two-stage matching workflow first narrows down possible matches using deterministic checks, then uses Google's Gemini model to compare shortlisted reports. This helps keep AI calls focused while allowing the system to fall back to heuristic matching when the model is unavailable.
+
+**What makes it interesting**
+- **Multimodal matching:** analyses uploaded item photos and compares visual characteristics alongside descriptions, location, and timing.
+- **Location-aware discovery:** uses geohash indexing, distance calculations, and progressively wider search radii to find nearby reports while keeping public coordinates approximate.
+- **Privacy-first verification:** keeps distinguishing item details in a private data area and supports anonymous owner/finder conversations.
+- **Human-controlled recovery:** AI can assist with matching and verification guidance, but it cannot approve an ownership claim or complete a handover. Both parties confirm the physical return.
+- **End-to-end workflow:** supports reporting, candidate matches, private messaging, verification decisions, meeting coordination, and recovery tracking.
+
+**Engineering & technology:** React 19 · TypeScript · Tailwind CSS · Vite · Node.js · Express · Firebase Authentication · Cloud Firestore · Google Gemini · Cloudinary · AES-256-GCM
+
+[Explore the source code, architecture, security notes, and testing guide →](https://github.com/RehanShaik09/findr-ai)
+
+---
 
 ### 02 / [Quantum Gadgets](https://github.com/RehanShaik09/quantum-gadgets-website)
-**Electronics storefront & web experience**
+**An electronics storefront and product-discovery experience**
 
-An electronics-focused storefront built with Wix Studio, featuring responsive layouts, product categories, navigation, and product showcase sections.
+Quantum Gadgets is an electronics-focused storefront created with Wix Studio. The goal was to organise a digital shop experience so visitors can browse product categories, move through the site easily, and explore product showcase sections without the interface feeling cluttered.
 
-<sub>Wix Studio · Responsive Design · UI/UX</sub>
+The project focuses on the presentation layer: responsive page composition, navigation, visual consistency, and adapting the shopping experience to different screen sizes. It was also an opportunity to practise thinking about a website as a complete user journey—from arriving on the storefront to finding a product category.
+
+**What I worked on**
+- Responsive layouts designed for desktop, tablet, and mobile screens.
+- Product-category sections that organise the storefront's content.
+- Navigation structure intended to make browsing straightforward.
+- Product showcase areas that give the site a clear e-commerce feel.
+- Visual hierarchy and UI/UX decisions for a consistent browsing experience.
+
+**Tools & concepts:** Wix Studio · Responsive Web Design · UI/UX · E-commerce Layout Design
+
+[Visit the live Quantum Gadgets website →](https://rehanroshan09.wixstudio.com/quantum-gadgets) · [View repository →](https://github.com/RehanShaik09/quantum-gadgets-website)
+
+---
 
 ### 03 / AgriHub
-**Agriculture-focused web project**
+**An agriculture-focused web project**
 
-A website developed as part of the **Telangana X × NxtWave** initiative.
+AgriHub was developed as part of the **Telangana X × NxtWave initiative**. It gave me an opportunity to work on a web experience in the agriculture domain and think about how digital interfaces can organise information around a real-world area of interest.
+
+This project is part of my broader learning journey: exploring different problem spaces, translating a project brief into a website, and gaining experience through building.
+
+**Context:** Telangana X × NxtWave initiative · Web Development
+
+---
 
 ### 04 / [Fashion Hub](https://github.com/RehanShaik09/ecommerce-website)
-**The first one. The beginning.**
+**My first website — the beginning of the journey**
 
-My first website, built while learning HTML, CSS, and JavaScript. It includes product listings, product details, navigation, and a basic cart interface.
+Fashion Hub is where I started experimenting with web development. I built it while learning HTML, CSS, and JavaScript, using a fashion-store concept to practise how individual pages, layouts, and interactions fit together into a complete website.
 
-Every builder has a starting point. This one stays here as a reminder of mine. ❤️
+It grew into a multi-page front-end shopping experience with a landing page, product listings, product details, navigation, and a basic cart interface. More importantly, it was where I began understanding the relationship between page structure, styling, and JavaScript-driven behaviour.
 
-<sub>HTML · CSS · JavaScript</sub>
+**What I learned by building it**
+- Structuring a website across multiple pages.
+- Using HTML to organise content and CSS to shape the layout.
+- Adding interactions with JavaScript and DOM manipulation.
+- Connecting navigation and product browsing into a simple user journey.
+- Taking a first idea from a blank page to a live website.
+
+**Built with:** HTML5 · CSS3 · JavaScript
+
+[Visit the live Fashion Hub website →](https://ecomerres.niat.tech) · [View source code →](https://github.com/RehanShaik09/ecommerce-website)
+
+This one stays last in the showcase—not because it matters least, but because it's the first chapter. ❤️
 
 ---
 
