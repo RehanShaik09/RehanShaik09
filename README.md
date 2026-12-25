@@ -35,10 +35,10 @@ These projects reflect different parts of my journey: building AI-assisted workf
 <div align="center">
 
 <a href="https://github.com/RehanShaik09/findr-ai">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RehanShaik09&repo=findr-ai&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="FINDR AI repository card"/>
+  <a href="https://github.com/RehanShaik09/findr-ai"><img src="https://raw.githubusercontent.com/RehanShaik09/RehanShaik09/main/assets/findr-card.svg" alt="FINDR AI repository card"/></a>
 </a>
 <a href="https://github.com/RehanShaik09/quantum-gadgets-website">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RehanShaik09&repo=quantum-gadgets-website&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Quantum Gadgets repository card"/>
+  <a href="https://github.com/RehanShaik09/quantum-gadgets-website"><img src="https://raw.githubusercontent.com/RehanShaik09/RehanShaik09/main/assets/quantum-card.svg" alt="Quantum Gadgets repository card"/></a>
 </a>
 
 </div>
@@ -138,12 +138,9 @@ This one stays last in the showcase—not because it matters least, but because 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=RehanShaik09&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RehanShaik09&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8" alt="Most used languages"/>
-
 <img width="70%" src="https://streak-stats.demolab.com?user=RehanShaik09&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub contribution streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RehanShaik09&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" alt="GitHub contribution activity graph"/>
+[View my live GitHub contribution activity →](https://github.com/RehanShaik09/RehanShaik09?tab=overview)
 
 </div>
 
@@ -166,7 +163,7 @@ This one stays last in the showcase—not because it matters least, but because 
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:22D3EE,100:8B5CF6&height=100&section=footer" width="100%" alt="Decorative gradient footer"/>
+<img src="https://raw.githubusercontent.com/RehanShaik09/RehanShaik09/main/assets/profile-footer.svg" width="100%" alt="Animated profile footer"/>
 
 <sub>Made with curiosity, caffeine, and an unreasonable number of iterations. ✨</sub>
 
