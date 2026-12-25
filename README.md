@@ -30,18 +30,7 @@ I learn by making things: taking an idea, figuring out the architecture, getting
 
 ## featured_work — Things I've built
 
-These projects reflect different parts of my journey: building AI-assisted workflows, designing digital storefronts, and learning how to turn an idea into a working experience. The first two are my current public highlights; the others show earlier steps along the way.
-
-<div align="center">
-
-<a href="https://github.com/RehanShaik09/findr-ai">
-  <a href="https://github.com/RehanShaik09/findr-ai"><img src="https://raw.githubusercontent.com/RehanShaik09/RehanShaik09/main/assets/findr-card.svg?v=20261226" alt="FINDR AI repository card"/></a>
-</a>
-<a href="https://github.com/RehanShaik09/quantum-gadgets-website">
-  <a href="https://github.com/RehanShaik09/quantum-gadgets-website"><img src="https://raw.githubusercontent.com/RehanShaik09/RehanShaik09/main/assets/quantum-card.svg?v=20261226" alt="Quantum Gadgets repository card"/></a>
-</a>
-
-</div>
+These projects reflect different parts of my journey: building AI-assisted workflows, designing digital storefronts, exploring real-world problem spaces, and learning how to turn an idea into a working experience. Each project has its own README with the details, visuals, and technical notes.
 
 ### 01 / [FINDR AI](https://github.com/RehanShaik09/findr-ai)
 **An AI-assisted Lost & Found recovery platform**
